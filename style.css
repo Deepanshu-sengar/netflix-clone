@@ -1,0 +1,205 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    background-image: url("images/bg.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: max(1200px, 100vw);
+    height: 650px;
+    position: relative;
+}
+
+.main .box {
+    height: 650px;
+    width: 100%;
+    opacity: 0.69;
+    background-color: black;
+    position: absolute;
+    top: 0;
+}
+
+nav {
+    margin: auto;
+    justify-content: space-between;
+    display: flex;
+    max-width: 80vw;
+    align-items: center;
+    height: 100px;
+
+}
+
+nav img {
+    color: red;
+    width: 130px;
+    position: relative;
+    z-index: 10;
+}
+
+nav button {
+    margin-left: 15px;
+    position: relative;
+    z-index: 10;
+}
+
+.hero {
+    margin-top: 80px;
+    position: relative;
+    height: 470px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 23px;
+
+    color: aliceblue;
+    font-weight: 24px;
+    padding: 0 30px;
+    text-align: center;
+
+}
+
+.hero> :first-child {
+    font-size: 50px;
+    font-weight: 900;
+    text-align: center;
+}
+
+
+
+.seperation {
+    height: 5px;
+    background-color: rgb(53, 13, 20);
+    border-radius: 40px;
+    position: relative;
+    z-index: 20;
+
+}
+
+
+div .lang {
+    background-color: transparent;
+    border: 1px solid gray;
+    padding: 8px;
+    color: white;
+    border-radius: 6px;
+}
+
+.button {
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+div .btn1 {
+    padding: 8px;
+}
+
+div .btn2 {
+    padding: 16px 20px;
+    font-size: medium;
+}
+
+div .text {
+    color: aliceblue;
+    cursor: horizontal-text;
+    background-color: transparent;
+    border: 1px solid gray;
+    padding: 16px;
+    font-size: medium;
+    font-weight: 600;
+}
+
+.secondary {
+    background-color: rgba(0, 0, 0, 0.885);
+    height: auto;
+    width: 100%;
+}
+
+.headline {
+    color: white;
+    padding: 40px 20px;
+}
+
+.first {
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    cursor: pointer;
+
+}
+
+.image {
+    border-radius: 8px;
+}
+
+.poster {
+    margin: 20px;
+}
+
+.second {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin: 20px;
+}
+
+.reason {
+    background-color: rgb(52, 44, 89);
+    padding: 25px;
+    border-radius: 12px;
+    margin: 8px;
+    color: white;
+}
+
+h2 {
+    margin-bottom: 7px;
+}
+
+.third {
+    margin-left: 60px;
+    margin-right: 60px;
+    display: flex;
+    flex-direction: column;
+}
+
+.question {
+    color: white;
+    display: flex;
+    background-color: rgba(255, 255, 255, 0.192);
+    margin: 8px;
+    padding: 20px;
+    cursor: pointer;
+    justify-content: space-between;
+}
+
+.sign {
+    font-size: xx-large;
+    font-weight: 600;
+}
+
+.login {
+    color: white;
+    text-align: center;
+    margin: 50px;
+}
+
+.last {
+    cursor: pointer;
+    color: white;
+    margin: 40px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 10px;
+    text-decoration: underline;
+}
